@@ -11,9 +11,6 @@ This project is still a beta stage so expect few visual bugs. Although extensive
 
 🔗 **[ALSO ON BEDROCK EDITION](https://curseforge.com/minecraft-bedrock/texture-packs/armor-3d)**
 
-## 🟣 YOUTUBE SHOWCASES
-<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/hJxWqXQXDh4?t=699" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-
 ## 🟠 PLANNED FEATURES
 - 3D Wolf Armor (with modded/resource pack support)
 - 3D Horse Armor (with modded/resource pack support)
